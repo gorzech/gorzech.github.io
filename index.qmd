@@ -34,8 +34,9 @@ Email: grzegorz.orzechowski@lut.fi
 
 **Core areas**
 
+- Robotics and automation for heavy machinery
 - Multibody dynamics & flexible multibody simulation
-- Digital twins for machinery and robotics
+- Digital twins, virtual sensors and state estimation
 - Sim-to-real workflows and data-driven modeling
 
 I lead the **SuMec Lab** (Sustainable Mechatronics) at LUT Lahti: physics-informed robotics and AI for tough environments, with simulation and digital twins for non-road machinery.
